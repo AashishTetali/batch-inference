@@ -1,0 +1,22 @@
+[
+    {
+        "id": 1,
+        "prompt": "What is AI?"
+    },
+    {
+        "id": 2,
+        "prompt": "What is Machine Learning?"
+    },
+    {
+        "id": 3,
+        "prompt": "Explain Python"
+    },
+    {
+        "id": 4,
+        "prompt": "What is FastAPI?"
+    },
+    {
+        "id": 5,
+        "prompt": "Explain REST API"
+    }
+]
